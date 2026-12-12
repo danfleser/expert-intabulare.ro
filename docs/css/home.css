@@ -132,5 +132,7 @@ html{scroll-behavior:smooth}
 
 /* ---------- maps ---------- */
 .maps{border-top:1px solid var(--line)}
+.maps-placeholder{padding:48px 16px;text-align:center;background:var(--paper)}
+.maps-placeholder p{margin:0 0 12px}
 .maps iframe{display:block;width:100%;height:300px;border:0;max-width:100%}
 @media(min-width:960px){.maps iframe{height:360px}}
