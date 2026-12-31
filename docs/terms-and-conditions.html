@@ -37,7 +37,7 @@
       .legal-prose li{margin:6px 0;color:var(--ink-2)}
       .legal-prose a{text-decoration:underline;text-underline-offset:3px}
     </style>
-    <script src="/js/ga-consent.js" defer></script>
+    <script src="/js/privacy-choice.js" defer></script>
   </head>
   <body>
     <!-- Shared SVG symbols-->
@@ -265,15 +265,10 @@
         </div>
         <div class="footer-bottom">
           <span><span id="websiteYear"></span> &copy; <a href="https://northdan.com/" target="_blank" rel="noopener">Northdan</a>. Toate drepturile rezervate</span>
-          <span><a href="/privacy-policy.html">Politică de Confidențialitate</a> &nbsp;·&nbsp; <a href="/terms-and-conditions.html">Termeni si condiții</a></span>
+          <span><a href="/privacy-policy.html">Politică de Confidențialitate</a> &nbsp;·&nbsp; <a href="/terms-and-conditions.html">Termeni si condiții</a> &nbsp;·&nbsp; <button type="button" data-cookie-settings>Setări cookie-uri</button></span>
         </div>
       </div>
     </footer>
-    <!-- Cookie Alert Area-->
-    <div class="cookiealert">
-      <p>Acest site folosește cookie-uri. Pentru detalii, consultați<a class="ml-1" href="/privacy-policy.html" target="_blank">Politica de Confidențialitate.</a></p>
-      <button class="btn btn-ink btn-sm acceptcookies" type="button" aria-label="Close">Sunt de acord</button>
-    </div>
     <!-- Sticky Mobile CTA Bar-->
     <nav class="sticky-bar" aria-label="Contact rapid">
       <a class="btn btn-wa" href="https://api.whatsapp.com/send/?phone=40741478540&amp;text=Salut%21%20Doresc%20o%20ofert%C4%83.&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener">
@@ -282,16 +277,12 @@
       </a>
       <a class="btn btn-ghost" href="tel:0741478540">Sunați</a>
     </nav>
-    <!-- Site chrome JS (nav, cookie alert, footer year)-->
+    <!-- Site chrome JS (nav, footer year)-->
     <script>
       (function(){var n=document.getElementById('siteNav'),t=document.querySelector('.burger');
       if(t&&n){t.addEventListener('click',function(){var o=n.classList.toggle('show');t.setAttribute('aria-expanded',o)})}
       var ts=document.querySelectorAll('.nav-toggler');for(var i=0;i<ts.length;i++){(function(g){
       g.addEventListener('click',function(){var o=g.parentNode.classList.toggle('open');g.setAttribute('aria-expanded',o)})})(ts[i])}
-      var c=document.querySelector('.cookiealert'),b=document.querySelector('.acceptcookies');
-      if(c&&b){if(document.cookie.indexOf('acceptCookies=')<0){c.classList.add('show')}
-      b.addEventListener('click',function(){var d=new Date();d.setTime(d.getTime()+31536e6);
-      document.cookie='acceptCookies=true;expires='+d.toUTCString()+';path=/';c.classList.remove('show')})}
       var y=document.getElementById('websiteYear');if(y){y.textContent=new Date().getFullYear()}})();
     </script>
   </body>
